@@ -1,0 +1,161 @@
+.admin-section-title {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg,#f72585,#7209b7);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th, .admin-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #2a2a32;
+  text-align: left;
+}
+
+.admin-table tr:hover {
+  background: #1b1b20;
+}
+
+.edit-btn, .delete-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  margin-right: 8px;
+  font-weight: 600;
+}
+
+.edit-btn {
+  background: #4895ef;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background: #4361ee;
+}
+
+.delete-btn {
+  background: #f72585;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #b5179e;
+}
+
+.add-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #4cc9f0;
+  color: #000;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.2s ease;
+}
+
+.add-btn:hover {
+  background: #3a86ff;
+  color: #fff;
+}
+
+.service-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  background: #1b1b20;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.service-form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a2a32;
+  background: #0f0f11;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.service-form input:focus {
+  border-color: #4895ef;
+}
+
+.service-form select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a2a32;
+  background: #0f0f11;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.service-form select:focus {
+  border-color: #f72585;
+}
+
+.save-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #4895ef;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.save-btn:hover {
+  background: #4361ee;
+}
+/* Badges de roles */
+.badge-rol {
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+}
+
+.badge-cliente {
+  background: #3498db;
+}
+
+.badge-tecnico {
+  background: #9b59b6;
+}
+
+.badge-admin {
+  background: #e74c3c;
+}
+
+.loading-container {
+  text-align: center;
+  padding: 50px;
+  font-size: 18px;
+  color: #666;
+}
+
+.view-btn {
+  padding: 8px 15px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.view-btn:hover {
+  background: #2980b9;
+}
